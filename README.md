@@ -21,7 +21,7 @@ I build tools for AI coding agents, Windows utilities and apps. Coding agents li
 
 - **[kern-clean](https://github.com/clemensjl/kern-clean)**: disk cleanup for Windows. NTFS fast scan, perceptual-hash duplicate detection, hard-link dedup, HTML treemap reports. C# / .NET.
 - **[kernmind](https://github.com/clemensjl/kernmind)**: self-hosted, privacy-first second brain with bring-your-own-key AI search.
-- **[claude-skills](https://github.com/clemensjl/claude-skills)**: 17 agent skills, mainly for legal texts under Austrian law (imprint, GDPR, cookies, accessibility), plus a UX details audit.
+- **[claude-skills](https://github.com/clemensjl/claude-skills)**: 19 agent skills for legal texts per jurisdiction, compliance in the code (cookies, retention, AI Act) and product quality (UX rules, UX details audit, de-slopping AI-generated UI).
 - **[authcodegenerator](https://github.com/clemensjl/authcodegenerator)**: auth codes you can read aloud and type, like BOLD-MAPLE-0 instead of 483920. Python.
 - **[hengst-client](https://github.com/clemensjl/hengst-client)**: open-source Minecraft launcher in Rust with mods from Modrinth and CurseForge. Pre-alpha, GPL-3.0.
 - **[panini-tracker](https://github.com/clemensjl/panini-tracker)**: collection tracker for the Panini World Cup 2026 album. Single-file web app.
