@@ -19,7 +19,6 @@ I build tools for AI coding agents, Windows utilities and apps. Coding agents li
 
 ## Open source
 
-- **[kern-search](https://github.com/clemensjl/kern-search)**: searchable product database, 75 community spreadsheets merged into 100k+ deduplicated items. Next.js, crawlers on GitHub Actions.
 - **[kern-clean](https://github.com/clemensjl/kern-clean)**: disk cleanup for Windows. NTFS fast scan, perceptual-hash duplicate detection, hard-link dedup, HTML treemap reports. C# / .NET.
 - **[kernmind](https://github.com/clemensjl/kernmind)**: self-hosted, privacy-first second brain with bring-your-own-key AI search.
 - **[claude-skills](https://github.com/clemensjl/claude-skills)**: 17 agent skills, mainly for legal texts under Austrian law (imprint, GDPR, cookies, accessibility), plus a UX details audit.
